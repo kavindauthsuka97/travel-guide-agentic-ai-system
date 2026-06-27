@@ -1,0 +1,14 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+saved_itineraries/
+.vscode/
+.idea/
+.DS_Store
+"@ | Out-File -Encoding utf8 .gitignore
